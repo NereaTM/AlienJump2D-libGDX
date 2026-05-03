@@ -1,33 +1,40 @@
-# AlienJump
+# AlienJump 2D
 
-A [libGDX](https://libgdx.com/) project generated with [gdx-liftoff](https://github.com/libgdx/gdx-liftoff).
+Juego de plataformas 2D desarrollado con libGDX
 
-This project was generated with a template including simple application launchers and a main class extending `Game` that sets the first screen.
+## Tecnologías
 
-## Platforms
+![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
+![libGDX](https://img.shields.io/badge/libGDX-E74C3C?style=for-the-badge&logo=gamepad&logoColor=white)
+![Gradle](https://img.shields.io/badge/Gradle-02303A.svg?style=for-the-badge&logo=Gradle&logoColor=white)
+![Tiled](https://img.shields.io/badge/Tiled-5BA200?style=for-the-badge&logo=tiled&logoColor=white)
 
-- `core`: Main module with the application logic shared by all platforms.
-- `lwjgl3`: Primary desktop platform using LWJGL3; was called 'desktop' in older docs.
+## Funcionalidades
 
-## Gradle
+- 3 personajes jugables con estadísticas distintas (velocidad y salto)
+- 4 niveles con mapas diseñados en Tiled (.tmx)
+- 3 tipos de enemigos: babosa, abeja y caracol con IA de patrulla
+- Sistema de powerups: vida extra, invencibilidad y salto potenciado
+- Ranking top 10 con guardado persistente
+- Opciones de música y efectos de sonido
+- Pantalla de pausa con ajustes en partida
+- 3 niveles de dificultad que afectan al spawn de enemigos
 
-This project uses [Gradle](https://gradle.org/) to manage dependencies.
-The Gradle wrapper was included, so you can run Gradle tasks using `gradlew.bat` or `./gradlew` commands.
-Useful Gradle tasks and flags:
+## Instalación
 
-- `--continue`: when using this flag, errors will not stop the tasks from running.
-- `--daemon`: thanks to this flag, Gradle daemon will be used to run chosen tasks.
-- `--offline`: when using this flag, cached dependency archives will be used.
-- `--refresh-dependencies`: this flag forces validation of all dependencies. Useful for snapshot versions.
-- `build`: builds sources and archives of every project.
-- `cleanEclipse`: removes Eclipse project data.
-- `cleanIdea`: removes IntelliJ project data.
-- `clean`: removes `build` folders, which store compiled classes and built archives.
-- `eclipse`: generates Eclipse project data.
-- `idea`: generates IntelliJ project data.
-- `lwjgl3:jar`: builds application's runnable jar, which can be found at `lwjgl3/build/libs`.
-- `lwjgl3:run`: starts the application.
-- `test`: runs unit tests (if any).
+- Clonar repositorio
 
-Note that most tasks that are not specific to a single project can be run with `name:` prefix, where the `name` should be replaced with the ID of a specific project.
-For example, `core:clean` removes `build` folder only from the `core` project.
+```bash
+git clone https://github.com/NereaTM/AlienJump2D-libGDX.git
+cd AlienJump2D-libGDX
+```
+
+- Ejecutar
+
+```bash
+./gradlew lwjgl3:run
+```
+
+## Licencia
+
+Proyecto escolar de DAM Curso 2025–2026
