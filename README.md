@@ -35,6 +35,3 @@ cd AlienJump2D-libGDX
 ./gradlew lwjgl3:run
 ```
 
-## Licencia
-
-Proyecto escolar de DAM Curso 2025–2026
