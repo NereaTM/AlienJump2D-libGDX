@@ -1,37 +1,46 @@
 # AlienJump 2D
 
-Juego de plataformas 2D desarrollado con libGDX
+Juego de plataformas 2D con Java y libGDX. Recorre cuatro niveles, recoge monedas y utiliza potenciadores para superar enemigos y trampas.
 
-## Tecnologías
+## Tecnologías utilizadas
 
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![libGDX](https://img.shields.io/badge/libGDX-E74C3C?style=for-the-badge&logo=gamepad&logoColor=white)
-![Gradle](https://img.shields.io/badge/Gradle-02303A.svg?style=for-the-badge&logo=Gradle&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![libGDX](https://img.shields.io/badge/libGDX-E74C3C?style=for-the-badge)
+![Gradle](https://img.shields.io/badge/Gradle-02303A?style=for-the-badge&logo=gradle&logoColor=white)
 ![Tiled](https://img.shields.io/badge/Tiled-5BA200?style=for-the-badge&logo=tiled&logoColor=white)
 
 ## Funcionalidades
 
-- 3 personajes jugables con estadísticas distintas (velocidad y salto)
-- 4 niveles con mapas diseñados en Tiled (.tmx)
-- 3 tipos de enemigos: babosa, abeja y caracol con IA de patrulla
-- Sistema de powerups: vida extra, invencibilidad y salto potenciado
-- Ranking top 10 con guardado persistente
-- Opciones de música y efectos de sonido
-- Pantalla de pausa con ajustes en partida
-- 3 niveles de dificultad que afectan al spawn de enemigos
+- Tres personajes con distintas velocidades y capacidades de salto.
+- Cuatro niveles diseñados en Tiled y tres dificultades.
+- Enemigos con comportamiento de patrulla: babosas, abejas y caracoles.
+- Potenciadores de vida extra, invencibilidad y salto.
+- Sistema de vidas, puntuación y ranking local de las diez mejores partidas.
+- Menús de selección, pausa y ajustes de música y efectos de sonido.
 
-## Instalación
+## Organización
 
-- Clonar repositorio
+El módulo `core` contiene la lógica del juego, las pantallas, los personajes y los gestores de recursos, audio y niveles. El módulo `lwjgl3` permite ejecutarlo en escritorio.
+
+Los mapas, imágenes y sonidos se encuentran en `assets/`. El ranking y las preferencias se guardan mediante Preferences de libGDX.
+
+## Controles
+
+| Tecla | Acción |
+| --- | --- |
+| ← / → | Moverse |
+| Espacio | Saltar |
+| Esc | Pausar o reanudar |
+
+## Instalación y ejecución
+
+Requiere JDK 21.
 
 ```bash
 git clone https://github.com/NereaTM/AlienJump2D-libGDX.git
 cd AlienJump2D-libGDX
 ```
 
-- Ejecutar
-
-```bash
-./gradlew lwjgl3:run
+```powershell
+.\gradlew.bat lwjgl3:run
 ```
-
